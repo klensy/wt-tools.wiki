@@ -1,6 +1,17 @@
 ###List of interesting vromfs files:
+* WarThunder/
+ * /ui/*
+ * /aces.vromfs.bin
+ * /char.vromfs.bin
+ * /gui.vromfs.bin
+ * /lang.vromfs.bin
+ * /mis.vromfs.bin
+ * /webUi.vromfs.bin
 
-In **WarThunder** folder:
+
+***
+
+###Content of vromfs files:
 
 **aces.vromfs.bin**:
 * DM of planes: `aces.vromfs.bin\gamedata\flightmodels`
