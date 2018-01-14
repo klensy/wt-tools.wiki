@@ -1,4 +1,4 @@
-###List of interesting files:
+### List of interesting files:
 * WarThunder/
  * /ui/*
  * /Replays/ - wrpl files and replays.wdb (blk type file)
@@ -12,7 +12,7 @@
 
 ***
 
-###Content of vromfs files:
+### Content of vromfs files:
 
 **aces.vromfs.bin**:
 * DM of planes: `aces.vromfs.bin\gamedata\flightmodels`
